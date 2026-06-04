@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="REV PERFORMANCE — Garage de performance automobile. Préparation moteur, réglages et entretien haute précision.">
+    <title>REV PERFORMANCE | Haute Précision</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,600;0,700;0,900;1,300&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =============================================
+         NAVBAR FIXE
+    ============================================= -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="navbar__inner">
+            <a href="#intro" class="navbar__logo" aria-label="REV PERFORMANCE — Accueil">
+                <span class="navbar__logo-mark">R</span>
+                <span class="navbar__logo-text">REV <strong>PERFORMANCE</strong></span>
+            </a>
+
+            <ul class="navbar__links" role="list">
+                <li><a href="#scrolly"  class="navbar__link">Expertise</a></li>
+                <li><a href="#services" class="navbar__link">Services</a></li>
+                <li><a href="#reviews"  class="navbar__link">Avis</a></li>
+                <li><a href="#footer"   class="navbar__link">Contact</a></li>
+            </ul>
+
+            <button id="open-form-btn-nav" class="btn-nav-cta" type="button" aria-haspopup="dialog">
+                Rendez-vous
+            </button>
+
+            <!-- Burger mobile -->
+            <button class="navbar__burger" id="burger-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Menu mobile -->
+        <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+            <ul role="list">
+                <li><a href="#scrolly"  class="mobile-link">Expertise</a></li>
+                <li><a href="#services" class="mobile-link">Services</a></li>
+                <li><a href="#reviews"  class="mobile-link">Avis</a></li>
+                <li><a href="#footer"   class="mobile-link">Contact</a></li>
+            </ul>
+            <button id="open-form-btn-mobile" class="btn-contact mobile-cta" type="button">
+                Prendre rendez-vous
+            </button>
+        </div>
+    </nav>
+
+
+    <!-- =============================================
+         SECTION 1 — HERO
+    ============================================= -->
+    <header class="intro-zone" id="intro">
+        <div class="intro-content">
+            <span class="intro-eyebrow">Garage de Performance</span>
+            <h1 class="intro-title">REV<br><em>PERFORMANCE</em></h1>
+            <p class="intro-sub">L'ingénierie mécanique poussée à la perfection.</p>
+        </div>
+
+        <a href="#scrolly" class="scroll-cta" aria-label="Découvrir">
+            <span class="scroll-cta__label">Explorer</span>
+            <span class="scroll-cta__arrow">
+                <svg width="16" height="24" viewBox="0 0 16 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="8" y1="0" x2="8" y2="18" stroke="currentColor" stroke-width="1.5"/>
+                    <polyline points="2,13 8,20 14,13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+            </span>
+        </a>
+        <div class="hero-rule"></div>
+    </header>
+
+
+    <!-- =============================================
+         SECTION 2 — SCROLLYTELLING
+    ============================================= -->
+    <main class="scrolly-container" id="scrolly">
+
+        <div class="video-sticky" aria-hidden="true">
+            <video id="scrolly-video" src="moteur.mp4" autoplay loop muted playsinline preload="auto"></video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <section class="step step-1" aria-label="Précision Chirurgicale">
+            <article class="card" data-index="1">
+                <span class="card__number">01</span>
+                <h2 class="card__title">Précision<br>Chirurgicale</h2>
+                <p class="card__text">Réglage minutieux des soupapes et de la distribution. Chaque dixième de millimètre est mesuré, contrôlé et optimisé pour maximiser votre puissance.</p>
+            </article>
+        </section>
+
+        <section class="step step-2" aria-label="Performance Moteur">
+            <article class="card" data-index="2">
+                <span class="card__number">02</span>
+                <h2 class="card__title">Performance<br>Moteur</h2>
+                <p class="card__text">Entretien et réfection de vos pistons et segments. Nous redonnons à votre moteur sa compression d'origine — ou bien au-delà.</p>
+            </article>
+        </section>
+
+        <section class="step step-3" aria-label="Équilibrage Global">
+            <article class="card" data-index="3">
+                <span class="card__number">03</span>
+                <h2 class="card__title">Équilibrage<br>Global</h2>
+                <p class="card__text">Du vilebrequin à la transmission, nous veillons à ce que chaque joule d'énergie soit transmis sans la moindre perte mécanique.</p>
+            </article>
+        </section>
+
+    </main>
+
+
+    <!-- =============================================
+         SECTION 3 — SERVICES + TARIFS
+    ============================================= -->
+    <section class="services-zone" id="services" aria-label="Nos services">
+        <div class="services-inner">
+
+            <div class="section-header">
+                <span class="section-eyebrow">Ce que nous faisons</span>
+                <h2 class="section-title">Nos <em>Services</em></h2>
+                <p class="section-sub">Des prestations taillées pour la performance, adaptées à chaque véhicule et chaque pilote.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- Service 1 -->
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/>
+                            <path d="M15.54 8.46a5 5 0 0 1 0 7.07M8.46 8.46a5 5 0 0 0 0 7.07"/>
+                        </svg>
+                    </div>
+                    <span class="service-card__badge">Populaire</span>
+                    <h3 class="service-card__title">Diagnostic Complet</h3>
+                    <p class="service-card__desc">Analyse complète des systèmes électroniques, mécaniques et de la gestion moteur. Rapport détaillé fourni.</p>
+                    <div class="service-card__price">
+                        <span class="price-from">À partir de</span>
+                        <span class="price-value">89 €</span>
+                    </div>
+                    <button class="btn-service" type="button" data-open-modal>Prendre rendez-vous</button>
+                </article>
+
+                <!-- Service 2 -->
+                <article class="service-card service-card--featured">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <span class="service-card__badge service-card__badge--accent">Recommandé</span>
+                    <h3 class="service-card__title">Préparation Moteur</h3>
+                    <p class="service-card__desc">Optimisation complète : pistons, soupapes, vilebrequin, cartographie moteur. Gain de puissance garanti.</p>
+                    <div class="service-card__price">
+                        <span class="price-from">À partir de</span>
+                        <span class="price-value">490 €</span>
+                    </div>
+                    <button class="btn-service btn-service--featured" type="button" data-open-modal>Prendre rendez-vous</button>
+                </article>
+
+                <!-- Service 3 -->
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Entretien Premium</h3>
+                    <p class="service-card__desc">Entretien complet avec pièces haute performance. Vidange, filtration, distribution et vérification 30 points.</p>
+                    <div class="service-card__price">
+                        <span class="price-from">À partir de</span>
+                        <span class="price-value">149 €</span>
+                    </div>
+                    <button class="btn-service" type="button" data-open-modal>Prendre rendez-vous</button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 4 — AVIS CLIENTS (SLIDER)
+    ============================================= -->
+    <section class="reviews-zone" id="reviews" aria-label="Avis clients">
+        <div class="reviews-inner">
+
+            <div class="section-header">
+                <span class="section-eyebrow">Ils nous font confiance</span>
+                <h2 class="section-title">Avis <em>Clients</em></h2>
+            </div>
+
+            <div class="reviews-slider" role="region" aria-label="Témoignages clients" aria-live="polite">
+
+                <div class="reviews-track" id="reviews-track">
+
+                    <!-- Avis 1 -->
+                    <article class="review-card" aria-label="Avis de Marc D.">
+                        <div class="review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+                        <blockquote class="review-text">
+                            "Travail impeccable sur mon moteur. Le gain de puissance est immédiatement perceptible. Équipe professionnelle et transparente sur les tarifs."
+                        </blockquote>
+                        <footer class="review-author">
+                            <div class="review-avatar" aria-hidden="true">M</div>
+                            <div>
+                                <strong class="review-name">Marc D.</strong>
+                                <span class="review-vehicle">BMW M3 E46</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Avis 2 -->
+                    <article class="review-card" aria-label="Avis de Sophie L.">
+                        <div class="review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+                        <blockquote class="review-text">
+                            "Diagnostic précis, délais respectés et prix honnêtes. Mon véhicule n'a jamais aussi bien fonctionné. Je recommande sans hésitation."
+                        </blockquote>
+                        <footer class="review-author">
+                            <div class="review-avatar" aria-hidden="true">S</div>
+                            <div>
+                                <strong class="review-name">Sophie L.</strong>
+                                <span class="review-vehicle">Renault Mégane RS</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Avis 3 -->
+                    <article class="review-card" aria-label="Avis de Karim B.">
+                        <div class="review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+                        <blockquote class="review-text">
+                            "La préparation moteur a transformé ma voiture. +45ch au banc. Sérieux, passionnés et à l'écoute. La référence dans la région."
+                        </blockquote>
+                        <footer class="review-author">
+                            <div class="review-avatar" aria-hidden="true">K</div>
+                            <div>
+                                <strong class="review-name">Karim B.</strong>
+                                <span class="review-vehicle">Volkswagen Golf GTI Mk7</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Avis 4 -->
+                    <article class="review-card" aria-label="Avis de Thomas R.">
+                        <div class="review-stars" aria-label="4 étoiles sur 5">
+                            ★★★★☆
+                        </div>
+                        <blockquote class="review-text">
+                            "Très bon accueil, explications claires sur les interventions. Le suivi après-vente est exemplaire. Je confie tous mes véhicules ici."
+                        </blockquote>
+                        <footer class="review-author">
+                            <div class="review-avatar" aria-hidden="true">T</div>
+                            <div>
+                                <strong class="review-name">Thomas R.</strong>
+                                <span class="review-vehicle">Subaru WRX STI</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                </div><!-- /.reviews-track -->
+
+            </div><!-- /.reviews-slider -->
+
+            <!-- Contrôles slider -->
+            <div class="reviews-controls" aria-label="Contrôles du slider">
+                <button class="slider-btn slider-btn--prev" id="slider-prev" type="button" aria-label="Avis précédent">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"/>
+                    </svg>
+                </button>
+                <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Navigation des avis"></div>
+                <button class="slider-btn slider-btn--next" id="slider-next" type="button" aria-label="Avis suivant">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"/>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 5 — FOOTER / BIO + CTA
+    ============================================= -->
+    <footer class="footer-zone" id="footer">
+
+        <div class="footer-left" aria-hidden="true">
+            <div class="footer-img-frame">
+                <img
+                    src="moteur-footer.jpg"
+                    alt="Atelier REV PERFORMANCE"
+                    class="footer-img"
+                    loading="lazy"
+                >
+            </div>
+        </div>
+
+        <div class="footer-right">
+            <div class="bio-section">
+                <span class="bio-eyebrow">Notre Histoire</span>
+                <h2 class="brand-name">REV PERFORMANCE</h2>
+                <p class="bio-text">
+                    Né de la passion absolue pour la performance et la mécanique de précision,
+                    REV PERFORMANCE est devenu la référence de la préparation automobile.
+                    Nous transformons chaque véhicule pour repousser les limites de la puissance,
+                    tout en garantissant une fiabilité chirurgicale. Notre atelier conjugue
+                    l'artisanat traditionnel et les technologies de pointe.
+                </p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="cta-section">
+                <h3 class="cta-title">Prêt à booster<br>votre véhicule&nbsp;?</h3>
+                <p class="cta-sub">Prenez rendez-vous dès aujourd'hui avec nos experts.</p>
+                <button id="open-form-btn" class="btn-contact" type="button" aria-haspopup="dialog">
+                    <span>Prendre rendez-vous</span>
+                    <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2025 REV PERFORMANCE — Template by <strong>Your Name</strong></p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <!-- =============================================
+         MODAL — Formulaire de rendez-vous
+    ============================================= -->
+    <div id="form-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+
+            <button id="close-form-btn" class="close-btn" type="button" aria-label="Fermer le formulaire">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <span class="modal-eyebrow">Haute Performance</span>
+            <h2 id="modal-title" class="modal-title">Demande de<br>Rendez-vous</h2>
+            <p class="modal-sub">Remplissez le formulaire ci-dessous. Un email de confirmation vous sera envoyé.</p>
+
+            <form id="appointment-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="last-name">Nom</label>
+                        <input type="text" id="last-name" name="user_lastname" required placeholder="Dupont" autocomplete="family-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="first-name">Prénom</label>
+                        <input type="text" id="first-name" name="user_firstname" required placeholder="Jean" autocomplete="given-name">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Téléphone</label>
+                    <input type="tel" id="phone" name="user_phone" required placeholder="+32 4 71 23 45 67" autocomplete="tel">
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse Email</label>
+                    <input type="email" id="email" name="user_email" required placeholder="exemple@gmail.com" autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="vehicle">Véhicule</label>
+                    <input type="text" id="vehicle" name="user_vehicle" placeholder="Marque, Modèle, Année">
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span class="btn-submit__text">Confirmer le rendez-vous</span>
+                    <span class="btn-submit__loader" aria-hidden="true"></span>
+                </button>
+            </form>
+
+            <div id="form-status" class="status-message" role="alert" aria-live="polite"></div>
+
+        </div>
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+    <script src="script.js" defer></script>
+
+</body>
+</html>
